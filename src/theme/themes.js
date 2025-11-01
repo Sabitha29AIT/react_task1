@@ -10,6 +10,7 @@ export const lightTheme = {
     accent: COLORS.accent,
     border: COLORS.border,
     card: COLORS.cardLight,
+    listTile : COLORS.listTileLight
   },
 };
 
@@ -21,6 +22,7 @@ export const darkTheme = {
     primary: COLORS.primary,
     accent: COLORS.accent,
     border: COLORS.border,
-    card : COLORS.cardDark
+    card : COLORS.cardDark,
+    listTile : COLORS.listTileDark
   },
 };

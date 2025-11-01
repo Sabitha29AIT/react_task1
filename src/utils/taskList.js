@@ -7,8 +7,11 @@ import { getString } from '../i18n/strings';
 import { STRING_KEYS } from '../constants/strings';
 import Card from '../components/Card';
 import TaskDetails from './TaskDetails';
-import TextEditor from '../screens/TextEditor';
+import TextEditor from '../screens/TaskNo3/TextEditor';
 import { useNavigation } from '@react-navigation/native';
+import Search from '../screens/TaskNo5/Search';
+import RichTextEditorScreen from '../screens/TaskNo6/RichText';
+import FileUploaderScreen from '../screens/TaskNo6/FilePicker';
 const allTasks = [
   new TaskDetails('1', 'Task 1', true),
   new TaskDetails('2', 'Task 2', true),
@@ -16,6 +19,8 @@ const allTasks = [
   new TaskDetails('4', 'Task 4', false),
   new TaskDetails('5', 'Task 5', false),
   new TaskDetails('6', 'Task 6', false),
+  new TaskDetails('7', 'Task 7', false),
+  new TaskDetails('8', 'Task 8', false),
 ];
 
 const TaskList = () => {
@@ -26,6 +31,20 @@ const TaskList = () => {
   const handlePress = (item) => {
     if(item.taskNo == '3'){
       navigation.navigate("Task3")
+    }
+    else if(item.taskNo == '4'){
+       navigation.navigate("Task4")
+    }
+    else if(item.taskNo == '5'){
+       navigation.navigate("Task5")
+    }
+
+     else if(item.taskNo == '6'){
+       navigation.navigate("RichText")
+    }
+
+     else if(item.taskNo == '7'){
+       navigation.navigate("FileUploaderScreen")
     }
     else{
     Alert.alert(

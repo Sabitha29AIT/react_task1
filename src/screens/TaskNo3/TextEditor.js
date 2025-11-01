@@ -1,8 +1,8 @@
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 import React, { useState } from 'react';
-import Title from '../components/Title';
+import Title from '../../components/Title';
 import { useNavigation } from '@react-navigation/native';
-import { useTheme } from '../context/theme_context'; // ← use your custom theme hook
+import { useTheme } from '../../context/theme_context'; // ← use your custom theme hook
 
 const TextEditor = () => {
   const [name, setName] = useState('');

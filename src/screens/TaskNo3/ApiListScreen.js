@@ -1,10 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { View, Text, FlatList, ActivityIndicator, TouchableOpacity, StyleSheet, Modal ,Image} from 'react-native';
-import { useTheme } from '../context/theme_context';
-import { getString } from '../i18n/strings';
-import { STRING_KEYS } from '../constants/strings';
-import { useLanguage } from '../context/language_context';
-import Title from '../components/Title';
+import { useTheme } from '../../context/theme_context';
+import { getString } from '../../i18n/strings';
+import { STRING_KEYS } from '../../constants/strings';
+import { useLanguage } from '../../context/language_context';
+import Title from '../../components/Title';
 import { useNavigation } from '@react-navigation/native';
 const AppModal = ({ visible, onClose, message, language }) => {
   return (

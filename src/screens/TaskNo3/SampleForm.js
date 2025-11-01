@@ -1,14 +1,14 @@
 import React, { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
-import Title from '../components/Title';
-import AppButton from '../components/AppButton';
-import TextField from '../components/TextField';
-import { useTheme } from '../context/theme_context';
-import { validateName, validateEmail } from '../utils/Validation';
-import { getString } from '../i18n/strings';
-import { STRING_KEYS } from '../constants/strings';
-import { useLanguage } from '../context/language_context';
+import Title from '../../components/Title';
+import AppButton from '../../components/AppButton';
+import TextField from '../../components/TextField';
+import { useTheme } from '../../context/theme_context';
+import { validateName, validateEmail } from '../../utils/Validation';
+import { getString } from '../../i18n/strings';
+import { STRING_KEYS } from '../../constants/strings';
+import { useLanguage } from '../../context/language_context';
 const SampleForm = () => {
   const navigation = useNavigation();
   const { theme } = useTheme();

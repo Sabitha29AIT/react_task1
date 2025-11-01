@@ -1,9 +1,9 @@
 import { StyleSheet, Text, View } from 'react-native'
 import React, { useState } from 'react'
-import Title from '../components/Title'
+import Title from '../../components/Title'
 import { useNavigation } from '@react-navigation/native'
-import AppButton from '../components/AppButton'
-import { useTheme } from '../context/theme_context'
+import AppButton from '../../components/AppButton'
+import { useTheme } from '../../context/theme_context'
 const Counter = () => {
   const [val, setVal] = useState(0);
   const navigation = useNavigation();
